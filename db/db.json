@@ -1,0 +1,229 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "src/assets/profile1.png"
+      },
+      "image": "src/assets/post1.jpg",
+      "caption": "Beautiful sunset 🌅 #Nature",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot 😍"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "emma_smith",
+        "profile_pic": "src/assets/profile2.png"
+      },
+      "image": "src/assets/post2.jpg",
+      "caption": "Coffee and coding ☕💻",
+      "likes": 250,
+      "comments": [
+        {
+          "user": "coder_guy",
+          "comment": "Best combination ever!"
+        },
+        {
+          "user": "sarah_01",
+          "comment": "Looks productive 😄"
+        }
+      ],
+      "timestamp": "2025-03-15T09:15:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "travel_with_me",
+        "profile_pic": "src/assets/profile3.png"
+      },
+      "image": "src/assets/post3.jpg",
+      "caption": "Exploring the mountains 🏔️",
+      "likes": 450,
+      "comments": [
+        {
+          "user": "adventure_lover",
+          "comment": "This view is incredible!"
+        },
+        {
+          "user": "nature_fan",
+          "comment": "Adding this to my bucket list."
+        }
+      ],
+      "timestamp": "2025-04-02T16:45:00Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "foodie_world",
+        "profile_pic": "src/assets/profile2.png"
+      },
+      "image": "src/assets/post1.jpg",
+      "caption": "Homemade pizza 🍕",
+      "likes": 310,
+      "comments": [
+        {
+          "user": "chef_master",
+          "comment": "Looks delicious!"
+        },
+        {
+          "user": "pizza_fan",
+          "comment": "Recipe please 😋"
+        }
+      ],
+      "timestamp": "2025-04-20T18:20:00Z"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "fitness_pro",
+        "profile_pic": "src/assets/profile3.png"
+      },
+      "image": "src/assets/post3.jpg",
+      "caption": "Morning workout completed 💪",
+      "likes": 520,
+      "comments": [
+        {
+          "user": "gym_buddy",
+          "comment": "Keep pushing!"
+        },
+        {
+          "user": "health_first",
+          "comment": "Inspiring 🔥"
+        }
+      ],
+      "timestamp": "2025-05-01T06:00:00Z"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "vasanth",
+    "profile_pic": "src/assets/s1.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "101",
+      "username": "john_doe",
+      "profile_pic": "src/assets/profile1.png"
+    },
+    {
+      "id": "102",
+      "username": "emma_smith",
+      "profile_pic": "src/assets/profile2.png"
+    },
+    {
+      "id": "103",
+      "username": "raj",
+      "profile_pic": "src/assets/profile3.png"
+    },
+    {
+      "id": "104",
+      "username": "foodie_world",
+      "profile_pic": "src/assets/profile2.png"
+    },
+    {
+      "id": "105",
+      "username": "fitness_pro",
+      "profile_pic": "src/assets/profile3.png"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "src/assets/profile1.png"
+      },
+      "image": "/src/assets/s1.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "emma_smith",
+        "profile_pic": "src/assets/profile2.png"
+      },
+      "image": "/src/assets/s2.jpg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "travel_with_me",
+        "profile_pic": "src/assets/profile3.png"
+      },
+      "image": "/src/assets/s3.jpg"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "foodie_world",
+        "profile_pic": "src/assets/profile2.png"
+      },
+      "image": "/src/assets/s4.jpg"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "fitness_pro",
+        "profile_pic": "src/assets/profile3.png"
+      },
+      "image": "/src/assets/s5.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "3",
+      "username": "alex_smith",
+      "profile_pic": "src/assets/profile3.png"
+    },
+    {
+      "id": "m3n0oWykuoc",
+      "username": "raj"
+    },
+    {
+      "id": "v7ibAdRYgu4",
+      "username": "fitness_pro"
+    },
+    {
+      "id": "Dg61A4tHG4E",
+      "username": "foodie_world"
+    },
+    {
+      "id": "rww7pW23Sis",
+      "username": "emma_smith"
+    },
+    {
+      "id": "wD0Ol4PVAok",
+      "username": "emma_smith"
+    },
+    {
+      "id": "yCZ4eGHztB4",
+      "username": "john_doe"
+    },
+    {
+      "id": "FJwKGSzdQC8",
+      "username": "raj"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
